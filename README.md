@@ -35,4 +35,3 @@ A relative valuation model benchmarking **Elvy FMCG** against five listed Indian
 
 ## Files Included
 - [`Comparable Company Analysis project.xlsx`](./Comparable%20Company%20Analysis%20project.xlsx) — Excel valuation workbook
-- [`elvy_fmcg_cca_summary.pdf`](./elvy_fmcg_cca_summary.pdf) — One-page executive summary with Elvy FMCG header logo
